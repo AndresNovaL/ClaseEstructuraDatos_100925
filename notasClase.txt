@@ -1,0 +1,29 @@
+int --> 2-5 bytes
+short --> 2 bytes
+long --> 4-8 bytes
+
+
+Repositorio -> Codespaces -> puntero.c
+
+SAP -> Garantiza buenos ingresos (es una tecnología/competencia bien remunerada).
+
+Lenguajes Considerables para Aprender:
+- C / C++ (.NET): Lenguajes de bajo nivel con control detallado de memoria. C++ puede usarse con .NET para desarrollo más estructurado.
+- C# (Unity): Ideal para desarrollo de videojuegos.
+- Go / Rust: Lenguajes modernos enfocados en eficiencia, concurrencia y seguridad de memoria.
+
+Si hay interés en los lenguajes anteriores, es importante aprender lo siguiente:
+- variables, ciclos, funciones.
+
+
+nombre = "Andres"  # 400 bits / 50 bytes
+print(nombre)      # Python genera una copia → ~122 bytes usados
+
+-> En Python, usar print() genera una copia de la variable, duplicando su uso en memoria.
+-> En C, el mismo valor puede ocupar solo 6 bytes, lo que representa una gestión de memoria mucho más eficiente.
+
+
+Recomendaciones:
+- Evitar print() en producción: Hace el programa más lento.
+- Usar logger: Permite depurar el código sin impacto significativo en el rendimiento.
+- Punteros en C: Evitan copias innecesarias de variables → eficiencia y control de recursos.
